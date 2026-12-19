@@ -259,6 +259,21 @@ The Swag1155 collection is a clone created by `SwagFactory`, so it is not in
 `scripts/sync-contracts.mjs`, `SWAG_CHAIN=ethereum`) and is exposed as
 `SWAG_COLLECTION` from `config/constants.ts`.
 
+### ENS subnames (`<label>.ethcali.eth`)
+
+Minted on Base through ETH Cali's Durin deployment. Contracts, ABIs and deployment notes live in
+[ETHcali/subdominios-para-ethcali.eth](https://github.com/ETHcali/subdominios-para-ethcali.eth), a fork of
+[Durin](https://github.com/ensdomains/durin). The app reads the addresses from `ENS_CONFIG` in `config/constants.ts`.
+
+| Contract | Network | Address |
+|----------|---------|---------|
+| L2 Registry | Base | [`0x58f23036463463f947aeadab97eeecf5a76049c7`](https://basescan.org/address/0x58f23036463463f947aeadab97eeecf5a76049c7) |
+| L2 Registrar | Base | [`0x7103595fc32b4072b775e9f6b438921c8cf532ed`](https://basescan.org/address/0x7103595fc32b4072b775e9f6b438921c8cf532ed) |
+| L1 Resolver | Ethereum mainnet | [`0x8A968aB9eb8C084FBC44c531058Fc9ef945c3D61`](https://etherscan.io/address/0x8A968aB9eb8C084FBC44c531058Fc9ef945c3D61) |
+
+Mainnet resolution is pending: `ethcali.eth` still uses the ENS PublicResolver. It goes live once the
+ETH Cali Safe sets the Durin L1 Resolver on the name. Until then the wallet reads the Base registry directly.
+
 ## Network Support
 
 | Network | Chain ID | Role | Explorer |
